@@ -1,0 +1,12 @@
+{
+  "format": "stan-web-ide.run/1",
+  "stan": "/lotka-volterra/main.stan",
+  "data": "/lotka-volterra/data.json",
+  "output_dir": "/lotka-volterra/main.out",
+  "num_chains": 4,
+  "num_warmup": 1000,
+  "num_samples": 1000,
+  "init_radius": 2,
+  "seed": 2921089899,
+  "compute_time_sec": 43.922
+}

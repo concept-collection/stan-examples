@@ -1,0 +1,4 @@
+stan: "main.stan"
+data: data.json
+num_chains: 6
+num_warmup: 100
