@@ -1,0 +1,2 @@
+stan: "main.stan"
+data: data.json
